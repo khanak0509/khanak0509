@@ -81,7 +81,7 @@
 
 <p align="center">
   <img 
-    src="https://raw.githubusercontent.com/khanak0509/README/output/github-contribution-grid-snake.svg"
+    src="https://raw.githubusercontent.com/khanak0509/khanak0509/output/github-contribution-grid-snake.svg"
     alt="GitHub Contribution Shooter Game"
   />
 </p>
