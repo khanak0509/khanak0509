@@ -10,6 +10,13 @@
 
 <br/>
 
+<!-- Trophies -->
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=khanak0509&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+</div>
+
+<br/>
+
 **Specializing in Agentic AI Systems • App Development • LLM Pipelines • Computer Vision**
 
 <br/>
@@ -65,6 +72,14 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=khanak0509&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub Streak" />
 </div>
 
+<br/>
+
+<!-- Activity Graph -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khanak0509&theme=tokyonight&hide_border=true&bg_color=00000000" width="100%" />
+</div>
+
+<br/>
 <br/>
 
 <div align="center">
