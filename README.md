@@ -1,45 +1,86 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=3590F7&center=true&vCenter=true&width=435&lines=Hi,+I'm+Khanak!;Material+Engineering+Student;Python+%26+C%2B%2B+Developer;Building+AI+Agents" alt="Typing SVG" />
-</div>
+<h1 align="center">Hi 👋, I'm Khanak Khandelwal</h1>
+<h3 align="center">AI • Machine Learning • Computer Vision • Systems & Automation</h3>
 
-<div align="center">
-  <h3>🚀 About Me</h3>
-</div>
-
-- 🔭 I’m currently working on **Agentic AI with LangGraph & FastAPI**
-- 🌱 I’m currently learning **Data Structures & Algorithms in C++**
-- 🎓 My field of study is **Material Engineering**
-- ⚡ Fun fact: I'm building tools to automate video editing and trading!
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=khanak0509&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
 
 ---
 
-<div align="center">
-  <h3>🛠️ Languages and Tools</h3>
-  
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-</div>
+## 🚀 About Me
+- 🔭 Building **AI systems, LLM pipelines & automation tools**
+- 🌱 Learning **PyTorch, LLM fine-tuning, AI agents**
+- 🧠 Strong in **C++, DSA, Algorithms**
+- 📰 Working with **OCR, CV, vector search (FAISS)**
+- 🎥 Exploring **AI-powered video editing (FFmpeg + LLMs)**
 
 ---
 
-<div align="center">
-  <h3>📊 GitHub Stats</h3>
-  
-  <p>
-    <img src="https://YOUR-NEW-VERCEL-LINK/api?username=khanak0509&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Khanak's Stats" height="160" />
-    <img src="https://YOUR-NEW-VERCEL-LINK/api/top-langs/?username=khanak0509&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Langs" height="160" />
-  </p>
+## 🛠️ Tech Stack
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=khanak0509&theme=tokyonight&hide_border=true" alt="Streak" />
-</div>
+### Languages
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat&logo=postgresql)
+
+### AI / ML
+![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?style=flat&logo=pytorch)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat)
+
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat)
 
 ---
 
-<div align="center">
-  <h3>🐍 Contribution Game</h3>
-  <img src="https://github.com/khanak0509/khanak0509/blob/output/github-contribution-grid-snake.svg" alt="snake" />
-</div>
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=khanak0509&show_icons=true&theme=tokyonight" />
+</p>
+
+---
+
+## 🔥 GitHub Streak
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=khanak0509&theme=tokyonight" />
+</p>
+
+---
+
+## 🧠 Most Used Languages
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khanak0509&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 📈 Contribution Activity Graph
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=khanak0509&theme=tokyonight" />
+</p>
+
+---
+
+## 🎮 Contribution Shooter Game (Day-wise Green Graph)
+
+> Each green square = a day you contributed  
+> The animation plays like a **game shooting through your activity**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/khanak0509/khanak0509/output/github-contribution-grid-snake.svg" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+- 🧑‍💻 GitHub: https://github.com/khanak0509
+- 💼 LinkedIn: *(add link)*
+- 📫 Email: *(add email)*
+
+---
+
+⭐ If you like my work, consider starring my repositories!
