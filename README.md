@@ -1,17 +1,17 @@
 <h1 align="center">Hi 👋, I'm Khanak Khandelwal</h1>
-<h3 align="center">AI • Machine Learning • Computer Vision • Systems & Automation</h3>
+<h3 align="center">AI • Machine Learning • Computer Vision • Agentic Systems</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=khanak0509&label=Profile%20views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=khanak0509&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 ---
 
 ## 🚀 About Me
 - 🔭 Building **AI systems, LLM pipelines & automation tools**
-- 🌱 Learning **PyTorch, LLM fine-tuning, AI agents**
+- 🌱 Learning **PyTorch, Agentic AI, MLOps**
 - 🧠 Strong in **C++, DSA, Algorithms**
-- 📰 Working with **OCR, CV, vector search (FAISS)**
+- 📰 Working with **OCR, CV & Vector Search (FAISS)**
 - 🎥 Exploring **AI-powered video editing (FFmpeg + LLMs)**
 
 ---
@@ -19,8 +19,8 @@
 ## 🛠️ Tech Stack
 
 ### Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=flat&logo=postgresql)
 
 ### AI / ML
@@ -58,28 +58,41 @@
 
 ---
 
-## 📈 Contribution Activity Graph
+## 📈 Contribution Activity
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=khanak0509&theme=tokyonight" />
 </p>
 
 ---
 
-## 🎮 Contribution Shooter Game (Day-wise Green Graph)
-
-> Each green square = a day you contributed  
-> The animation plays like a **game shooting through your activity**
+## 🎮 Contribution Shooter Game
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/khanak0509/khanak0509/output/github-contribution-grid-snake.svg" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF00&center=true&vCenter=true&width=550&lines=Initializing+Contribution+Shooter...;Green+Blocks+%3D+Daily+Commits;Auto-Updates+Every+24+Hours" />
+</p>
+
+<p align="center">
+  <img 
+    src="https://raw.githubusercontent.com/khanak0509/khanak0509/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Shooter Game"
+  />
+</p>
+
+<p align="center">
+  <sub>
+    🟩 Each green block = one day of contribution<br/>
+    🤖 Generated automatically using GitHub Actions<br/>
+    ⏱️ Updates daily
+  </sub>
 </p>
 
 ---
 
 ## 🌐 Connect With Me
 - 🧑‍💻 GitHub: https://github.com/khanak0509
-- 💼 LinkedIn: *(add link)*
-- 📫 Email: *(add email)*
+- 💼 LinkedIn: https://www.linkedin.com/in/khanak-khandelwal-2a3bb5318/
+- 🧠 LeetCode: https://leetcode.com/u/khanakkhandelwal/
+- 📫 Email: kkhanak512@gmail.com
 
 ---
 
