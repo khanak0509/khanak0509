@@ -8,8 +8,7 @@
   <a href="https://github.com/khanak0509">
     <img src="https://komarev.com/ghpvc/?username=khanak0509&label=PROFILE+VIEWS&color=2563EB&style=for-the-badge" alt="Profile Views" />
   </a>
-</div>
-
+</div
 <br/>
 
 ---
