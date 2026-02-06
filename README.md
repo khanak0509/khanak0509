@@ -13,7 +13,7 @@
 
 ---
 
-## ⚡ CORE COMPETENCIES
+## ⚡CORE COMPETENCIES
 //
 <div align="center">
   
