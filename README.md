@@ -11,26 +11,20 @@
 <br/>
 
 <h2 align="center">⇡ upstream</h2>
-<p align="center"><sub>39 pull requests merged into tools other developers use every day</sub></p>
+<p align="center"><sub>76 merged across 12 projects, into tools other developers use every day</sub></p>
 
 <p align="center">
   <a href="https://github.com/flutter/devtools/pulls?q=is%3Apr+author%3Akhanak0509+is%3Amerged"><img src="assets/oss-devtools.svg" width="49%" alt="flutter/devtools: 11 merged PRs" /></a>
   <a href="https://github.com/NeuroML/klea/pulls?q=is%3Apr+author%3Akhanak0509+is%3Amerged"><img src="assets/oss-klea.svg" width="49%" alt="NeuroML/klea: 21 merged PRs" /></a>
+  <a href="https://github.com/dart-lang/sdk/commits?author=khanak0509"><img src="assets/oss-sdk.svg" width="49%" alt="dart-lang/sdk: 4 commits merged via Gerrit" /></a>
   <a href="https://github.com/dart-lang/site-www/pulls?q=is%3Apr+author%3Akhanak0509+is%3Amerged"><img src="assets/oss-site-www.svg" width="49%" alt="dart-lang/site-www: 4 merged PRs" /></a>
-  <a href="https://github.com/search?q=author%3Akhanak0509+is%3Apr+is%3Amerged&type=pullrequests"><img src="assets/oss-also.svg" width="49%" alt="Also merged into zulip-flutter, Hyperledger Cello and CodeBoarding" /></a>
+  <a href="https://github.com/search?q=author%3Akhanak0509+is%3Apr+is%3Amerged&type=pullrequests"><img src="assets/oss-also.svg" width="98.5%" alt="Also merged into Security-Screening-System, VisionMate, DSA_Project, WisdomWeaver, zulip-flutter, Hyperledger Cello, CodeBoarding and streamlit_application" /></a>
 </p>
-
-<p align="center"><sub>
-  in review right now →
-  <a href="https://github.com/riscv/riscv-unified-db/pull/2010">riscv-unified-db</a> ·
-  <a href="https://github.com/flutter/devtools/pull/10017">flutter/devtools</a> ·
-  <a href="https://github.com/zulip/zulip/pull/38824">zulip</a>
-</sub></p>
 
 <br/>
 
 <div align="center">
-  <img src="assets/periodic.svg" width="100%" alt="Tech stack as a periodic table: Python, C++, Dart, Go, TypeScript, PyTorch, LangGraph, LangChain, Hugging Face, OpenCV, scikit-learn, MCP, Flutter, FastAPI, Docker, Kubernetes, gRPC, Postgres, RabbitMQ, Linux" />
+  <img src="assets/periodic.svg" width="100%" alt="Tech stack as a periodic table: Python, C++, Dart, TypeScript, SQL, PyTorch, LangGraph, LangChain, Hugging Face, OpenCV, scikit-learn, MCP, Flutter, FastAPI, Docker, Kubernetes, gRPC, Postgres, RabbitMQ, Linux" />
 </div>
 
 <br/>
@@ -108,15 +102,12 @@
 
 <br/>
 
-<h2 align="center">my contribution graph, but it fights back</h2>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/khanak0509/khanak0509/output/shooter.gif" width="100%" alt="Contribution graph space shooter" />
 </p>
 
 <br/>
 
-<p align="center"><sub>every merged PR gets a party parrot</sub></p>
 <p align="center">
   <img src="https://cultofthepartyparrot.com/parrots/hd/githubparrot.gif" height="30" />
   <img src="https://cultofthepartyparrot.com/parrots/hd/laptop_parrot.gif" height="30" />
