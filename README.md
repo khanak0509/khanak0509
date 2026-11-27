@@ -68,6 +68,8 @@
 
 **[CookVision](https://github.com/khanak0509/CookVision)**<br/><sub>snap a dish, get the recipe</sub>
 
+**[GenieBot](https://github.com/khanak0509/GenieBot)**<br/><sub>one assistant for Gmail, Forms, GitHub & SMS</sub>
+
 </td>
 </tr>
 </table>
