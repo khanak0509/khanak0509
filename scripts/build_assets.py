@@ -148,14 +148,26 @@ def hero():
       {on:.1f}%,100%{{opacity:0;transform:translateY(-14px)}}}}
     .float{{animation:float 6s ease-in-out infinite}}
     @keyframes float{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-7px)}}}}
-    .blink{{animation:blink 1s steps(1) infinite}}
-    @keyframes blink{{50%{{opacity:0}}}}
-    .wave{{transform-box:fill-box;transform-origin:70% 80%;animation:wave 2.4s ease-in-out infinite}}
-    @keyframes wave{{0%,60%,100%{{transform:rotate(0)}}10%,30%{{transform:rotate(14deg)}}20%,40%{{transform:rotate(-8deg)}}}}
+    .squig{{stroke-dasharray:260;animation:squig {step}s ease-out infinite}}
+    @keyframes squig{{0%{{stroke-dashoffset:260;opacity:1}}30%{{stroke-dashoffset:0}}85%{{stroke-dashoffset:0;opacity:1}}100%{{stroke-dashoffset:0;opacity:0}}}}
+    .arrow{{stroke-dasharray:200;animation:draw 1.4s .6s ease-out both}}
+    .note{{animation:fadein 1s .2s ease-out both}}
+    @keyframes draw{{from{{stroke-dashoffset:200}}to{{stroke-dashoffset:0}}}}
+    @keyframes fadein{{from{{opacity:0}}to{{opacity:1}}}}
     """
     likes = "".join(
-        f'<text class="hand like" style="animation-delay:{i*step}s" x="56" y="262" font-size="46" fill="{RED}">{escape(w)}</text>'
+        f'<text class="hand like" style="animation-delay:{i*step}s" x="56" y="266" font-size="50" fill="{RED}">{escape(w)}</text>'
         for i, w in enumerate(LIKES))
+    note = (f'<g class="note" transform="rotate(-5 600 70)">'
+            f'<text class="hand" x="520" y="66" font-size="28" fill="#F6F1E7" stroke="{BG}" stroke-width="5" '
+            f'stroke-linejoin="round" paint-order="stroke">me, 3 a.m., “one last fix”</text></g>'
+            f'<path class="arrow" d="M640 84 C 650 120, 670 135, 700 140" stroke="#F6F1E7" stroke-width="2.4" stroke-linecap="round"/>'
+            f'<path class="arrow" d="M688 132 L 701 140 L 690 151" stroke="#F6F1E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>')
+    glow = (f'<radialGradient id="g" cx="230" cy="190" r="300" gradientUnits="userSpaceOnUse">'
+            f'<stop offset="0" stop-color="{BLUE}" stop-opacity=".13"/><stop offset="1" stop-color="{BLUE}" stop-opacity="0"/></radialGradient>'
+            f'<rect width="{W}" height="{H}" rx="22" fill="url(#g)"/>')
+    squig = (f'<path class="squig" d="M58 284 q 15 -9 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0" '
+             f'stroke="{RED}" stroke-width="3" stroke-linecap="round" opacity=".8"/>')
     # Oggy sits flush on the right, fading into the background
     ox = 470
     pol = (f'<clipPath id="hc"><rect width="{W}" height="{H}" rx="22"/></clipPath>'
@@ -166,13 +178,12 @@ def hero():
            f'<image x="{ox}" y="0" width="{W-ox}" height="{H}" href="data:image/jpeg;base64,{b64("oggy.jpg")}" preserveAspectRatio="xMaxYMid slice"/>'
            "</g>")
     body = (f'<rect width="{W}" height="{H}" rx="22" fill="{BG}"/>'
-            f'<text class="mono" x="56" y="84" font-size="15" fill="{MUTED}">~/khanak $ whoami<tspan class="blink" fill="{TEXT}"> ▌</tspan></text>'
-            f'<text class="hand" x="56" y="160" font-size="68" fill="{TEXT}">Hi, I’m <tspan fill="{BLUE}">Khanak</tspan></text>'
-            f'<text class="hand" x="56" y="208" font-size="30" fill="{MUTED}">and I like…</text>'
-            f'{likes}'
-            f'<text class="sans" x="56" y="310" font-size="15" fill="{MUTED}">3rd year @ IIT Jodhpur</text>'
-            f'<text class="sans" x="56" y="334" font-size="15" fill="{MUTED}">{TOTAL_MERGED} PRs merged upstream</text>'
-            f'{pol}')
+            f'{glow}'
+            f'<text class="hand" x="56" y="150" font-size="72" fill="{TEXT}">Hi, I’m <tspan fill="{BLUE}">Khanak</tspan></text>'
+            f'<text class="hand" x="58" y="204" font-size="30" fill="{MUTED}">and I like…</text>'
+            f'{likes}{squig}'
+            f'<text class="sans" x="58" y="336" font-size="14" letter-spacing=".3" fill="{MUTED}">3rd year @ IIT Jodhpur</text>'
+            f'{pol}{note}')
     return svg(W, H, body, style)
 
 

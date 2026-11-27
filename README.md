@@ -46,18 +46,14 @@
 
 **[llm-eval-gate](https://github.com/khanak0509/llm-eval-gate)**<br/><sub>no eval pass, no deploy</sub>
 
-**[llm-auditor](https://github.com/khanak0509/llm-auditor)**<br/><sub>evidence-based hallucination checks</sub>
-
 </td>
 <td>
 
-**[orderbook-engine](https://github.com/khanak0509/orderbook-engine)**<br/><sub>C++20 matching, lock-free ingest</sub>
-
 **[itch-decoder](https://github.com/khanak0509/itch-decoder)**<br/><sub>zero-copy Nasdaq ITCH 5.0 parser</sub>
 
-**[Mini-Database-Engine](https://github.com/khanak0509/Mini-Database-Engine)**<br/><sub>SQL engine: lexer → B-tree → WAL</sub>
+**[unconflict](https://github.com/khanak0509/unconflict)**<br/><sub>resolves git merge conflicts for you</sub>
 
-**[tx-relay](https://github.com/khanak0509/tx-relay)**<br/><sub>gRPC tx queue with nonce ordering</sub>
+**[safe-shell](https://github.com/khanak0509/safe-shell)**<br/><sub>stops `rm -rf /` before it runs</sub>
 
 </td>
 <td>
@@ -67,8 +63,6 @@
 **[SpotPlayer](https://github.com/khanak0509/SpotPlayer)**<br/><sub>paste a link, play offline forever</sub>
 
 **[CookVision](https://github.com/khanak0509/CookVision)**<br/><sub>snap a dish, get the recipe</sub>
-
-**[agent-mesh](https://github.com/khanak0509/agent-mesh)**<br/><sub>multi-agent tutor over MCP</sub>
 
 </td>
 </tr>
