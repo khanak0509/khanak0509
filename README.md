@@ -83,15 +83,17 @@
   &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="64" alt="confused" />
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Hot%20Beverage.png" width="64" alt="chai" />
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Headphone.png" width="64" alt="headphones on" />
   &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Monocle.png" width="64" alt="debugging" />
   &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="64" alt="shipped" />
   &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Musical%20Notes.png" width="64" alt="music" />
+  &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Sleeping%20Face.png" width="64" alt="sleep" />
 </p>
-<p align="center"><sub>bug &nbsp;→&nbsp; panic &nbsp;→&nbsp; chai &nbsp;→&nbsp; debug &nbsp;→&nbsp; ship &nbsp;→&nbsp; sleep &nbsp;→&nbsp; repeat</sub></p>
+<p align="center"><sub>bug &nbsp;→&nbsp; panic &nbsp;→&nbsp; music &nbsp;→&nbsp; debug &nbsp;→&nbsp; ship &nbsp;→&nbsp; more music &nbsp;→&nbsp; sleep &nbsp;→&nbsp; repeat</sub></p>
 
 <br/>
 
