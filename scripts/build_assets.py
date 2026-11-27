@@ -156,23 +156,21 @@ def hero():
     likes = "".join(
         f'<text class="hand like" style="animation-delay:{i*step}s" x="56" y="262" font-size="46" fill="{RED}">{escape(w)}</text>'
         for i, w in enumerate(LIKES))
-    # polaroid
-    fx, fy, fw, fh = 548, 34, 420, 312
-    ix, iy, iw, ih = fx + 12, fy + 12, fw - 24, 224
-    pol = (f'<g class="float"><g transform="rotate(3 {fx+fw/2} {fy+fh/2})">'
-           f'<rect x="{fx+6}" y="{fy+10}" width="{fw}" height="{fh}" rx="6" fill="#000" opacity=".25"/>'
-           f'<rect x="{fx}" y="{fy}" width="{fw}" height="{fh}" rx="6" fill="#F7F4EC"/>'
-           f'<clipPath id="ph"><rect x="{ix}" y="{iy}" width="{iw}" height="{ih}" rx="3"/></clipPath>'
-           + img("oggy.jpg", ix, iy, iw, ih, "ph", "image/jpeg") +
-           f'<text class="hand" x="{fx+fw/2}" y="{fy+fh-30}" font-size="26" fill="#2B2F3A" text-anchor="middle">me, 3 a.m., “one last fix”</text>'
-           f'<rect x="{fx+fw/2-55}" y="{fy-14}" width="110" height="30" fill="{YELLOW}" opacity=".6" transform="rotate(-4 {fx+fw/2} {fy})"/>'
-           "</g></g>")
+    # Oggy sits flush on the right, fading into the background
+    ox = 470
+    pol = (f'<clipPath id="hc"><rect width="{W}" height="{H}" rx="22"/></clipPath>'
+           f'<linearGradient id="fade" x1="{ox}" x2="{ox+200}" y1="0" y2="0" gradientUnits="userSpaceOnUse">'
+           '<stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>'
+           f'<mask id="m"><rect x="{ox}" width="{W-ox}" height="{H}" fill="url(#fade)"/></mask>'
+           f'<g clip-path="url(#hc)" mask="url(#m)">'
+           f'<image x="{ox}" y="0" width="{W-ox}" height="{H}" href="data:image/jpeg;base64,{b64("oggy.jpg")}" preserveAspectRatio="xMaxYMid slice"/>'
+           "</g>")
     body = (f'<rect width="{W}" height="{H}" rx="22" fill="{BG}"/>'
             f'<text class="mono" x="56" y="84" font-size="15" fill="{MUTED}">~/khanak $ whoami<tspan class="blink" fill="{TEXT}"> ▌</tspan></text>'
             f'<text class="hand" x="56" y="160" font-size="68" fill="{TEXT}">Hi, I’m <tspan fill="{BLUE}">Khanak</tspan></text>'
             f'<text class="hand" x="56" y="208" font-size="30" fill="{MUTED}">and I like…</text>'
             f'{likes}'
-            f'<text class="sans" x="56" y="310" font-size="15" fill="{MUTED}">3rd-year CS @ IIT Jodhpur</text>'
+            f'<text class="sans" x="56" y="310" font-size="15" fill="{MUTED}">3rd year @ IIT Jodhpur</text>'
             f'<text class="sans" x="56" y="334" font-size="15" fill="{MUTED}">{TOTAL_MERGED} PRs merged upstream</text>'
             f'{pol}')
     return svg(W, H, body, style)
