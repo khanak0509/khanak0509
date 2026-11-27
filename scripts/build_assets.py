@@ -150,19 +150,23 @@ def hero():
     @keyframes float{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-7px)}}}}
     .squig{{stroke-dasharray:260;animation:squig {step}s ease-out infinite}}
     @keyframes squig{{0%{{stroke-dashoffset:260;opacity:1}}30%{{stroke-dashoffset:0}}85%{{stroke-dashoffset:0;opacity:1}}100%{{stroke-dashoffset:0;opacity:0}}}}
-    .arrow{{stroke-dasharray:200;animation:draw 1.4s .6s ease-out both}}
-    .note{{animation:fadein 1s .2s ease-out both}}
-    @keyframes draw{{from{{stroke-dashoffset:200}}to{{stroke-dashoffset:0}}}}
+    .note{{animation:fadein 1s .3s ease-out both, bob 5s 1.3s ease-in-out infinite}}
+    @keyframes bob{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-4px)}}}}
     @keyframes fadein{{from{{opacity:0}}to{{opacity:1}}}}
     """
     likes = "".join(
         f'<text class="hand like" style="animation-delay:{i*step}s" x="56" y="266" font-size="50" fill="{RED}">{escape(w)}</text>'
         for i, w in enumerate(LIKES))
-    note = (f'<g class="note" transform="rotate(-5 600 70)">'
-            f'<text class="hand" x="520" y="66" font-size="28" fill="#F6F1E7" stroke="{BG}" stroke-width="5" '
-            f'stroke-linejoin="round" paint-order="stroke">me, 3 a.m., “one last fix”</text></g>'
-            f'<path class="arrow" d="M640 84 C 650 120, 670 135, 700 140" stroke="#F6F1E7" stroke-width="2.4" stroke-linecap="round"/>'
-            f'<path class="arrow" d="M688 132 L 701 140 L 690 151" stroke="#F6F1E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>')
+    # thought cloud: Oggy is thinking the caption
+    puffs = [(580, 62, 150, 30), (485, 56, 34, 34), (535, 42, 38, 36), (595, 38, 40, 34),
+             (655, 44, 36, 34), (702, 58, 28, 28), (520, 80, 30, 26), (640, 82, 32, 26)]
+    trail = [(700, 99, 6), (713, 106, 4), (722, 110, 2.8)]
+    def blob(dx, dy, fill, op):
+        return (f'<g fill="{fill}" opacity="{op}" transform="translate({dx},{dy})">'
+                + "".join(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}"/>' for x, y, rx, ry in puffs)
+                + "".join(f'<circle cx="{x}" cy="{y}" r="{r}"/>' for x, y, r in trail) + "</g>")
+    note = (f'<g class="note">{blob(3, 5, "#000", .28)}{blob(0, 0, "#F6F1E7", 1)}'
+            f'<text class="hand" x="586" y="70" font-size="25" fill="#2B2F3A" text-anchor="middle">me, 3 a.m., “one last fix”</text></g>')
     glow = (f'<radialGradient id="g" cx="230" cy="190" r="300" gradientUnits="userSpaceOnUse">'
             f'<stop offset="0" stop-color="{BLUE}" stop-opacity=".13"/><stop offset="1" stop-color="{BLUE}" stop-opacity="0"/></radialGradient>'
             f'<rect width="{W}" height="{H}" rx="22" fill="url(#g)"/>')
