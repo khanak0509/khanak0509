@@ -42,12 +42,16 @@
 
 **[AdversaBench](https://github.com/khanak0509/AdversaBench)**<br/><sub>LLM red-teaming with multi-judge scoring</sub>
 
+**[OnCallGym](https://github.com/khanak0509/OnCallGym)**<br/><sub>RL gym where an LLM takes the pager</sub>
+
 **[GCG](https://github.com/khanak0509/GCG)**<br/><sub>greedy coordinate gradient jailbreaks</sub>
 
 **[llm-eval-gate](https://github.com/khanak0509/llm-eval-gate)**<br/><sub>no eval pass, no deploy</sub>
 
 </td>
 <td>
+
+**[agent-mesh](https://github.com/khanak0509/agent-mesh)**<br/><sub>5 services, RabbitMQ, agents over MCP</sub>
 
 **[itch-decoder](https://github.com/khanak0509/itch-decoder)**<br/><sub>zero-copy Nasdaq ITCH 5.0 parser</sub>
 
