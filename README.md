@@ -92,6 +92,8 @@
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Musical%20Notes.png" width="64" alt="music" />
   &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Sleeping%20Face.png" width="64" alt="sleep" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Repeat%20Button.png" width="64" alt="repeat" />
 </p>
 <p align="center"><sub>bug &nbsp;→&nbsp; panic &nbsp;→&nbsp; music &nbsp;→&nbsp; debug &nbsp;→&nbsp; ship &nbsp;→&nbsp; more music &nbsp;→&nbsp; sleep &nbsp;→&nbsp; repeat</sub></p>
 
