@@ -37,7 +37,7 @@ LIKES = ["open source", "breaking agents", "shipping apps"]
 UPSTREAM = [
     {
         "slug": "devtools", "org": "flutter", "repo": "devtools", "avatar": "flutter.png",
-        "desc": "Flutter's debugging & profiling suite", "merged": 11,
+        "desc": "Inspector · Performance · Logging panels",
         "prs": [
             "Fix frames chart freeze after switching screens",
             "Show widget file path in the Inspector",
@@ -46,7 +46,7 @@ UPSTREAM = [
     },
     {
         "slug": "klea", "org": "NeuroML", "repo": "klea", "avatar": "NeuroML.png",
-        "desc": "AI research assistant for neuroscience", "merged": 21,
+        "desc": "RAG retrieval · MCP tooling · releases",
         "prs": [
             "Cross-encoder rerank after RRF merge",
             "search_papers bundled tool",
@@ -55,7 +55,7 @@ UPSTREAM = [
     },
     {
         "slug": "sdk", "org": "dart-lang", "repo": "sdk", "avatar": "dart-lang.png",
-        "desc": "The Dart SDK · merged via Gerrit", "merged": 4, "unit": "COMMITS",
+        "desc": "Core library & tooling docs · via Gerrit",
         "prs": [
             "Clarify map modification during iteration",
             "Fix private named parameters example in CHANGELOG",
@@ -64,7 +64,7 @@ UPSTREAM = [
     },
     {
         "slug": "site-www", "org": "dart-lang", "repo": "site-www", "avatar": "dart-lang.png",
-        "desc": "dart.dev, the Dart website", "merged": 4,
+        "desc": "Language docs & runnable examples",
         "prs": [
             "Make linter rule search smarter",
             "Add abstract interface class examples",
@@ -72,17 +72,11 @@ UPSTREAM = [
         ],
     },
 ]
-ALSO = [  # (org, repo, merged)
-    ("SomdattaNag", "Security-Screening-System", 23),
-    ("kaushav07", "VisionMate", 4),
-    ("spectre-v-101", "DSA_Project", 3),
-    ("satvik091", "WisdomWeaver", 2),
-    ("zulip", "zulip-flutter", 1),
-    ("hyperledger-cello", "cello", 1),
-    ("CodeBoarding", "CodeBoarding", 1),
-    ("manideepBotsaa", "streamlit_application", 1),
+ALSO = [  # (org, repo, avatar)
+    ("zulip", "zulip-flutter", "zulip.png"),
+    ("hyperledger-cello", "cello", "hyperledger-cello.png"),
+    ("CodeBoarding", "CodeBoarding", "CodeBoarding.png"),
 ]
-TOTAL_MERGED = sum(u["merged"] for u in UPSTREAM) + sum(n for *_, n in ALSO)
 
 # (symbol, name, group) laid out in the real periodic-table silhouette
 GROUPS = {"lang": (BLUE, "languages"), "ai": (RED, "AI / ML"), "app": (GREEN, "apps"), "infra": (YELLOW, "infra")}
@@ -219,27 +213,22 @@ def upstream_card(u):
     body = (card_frame(W, H) + avatar(u["avatar"], 26, 26, 48, "av")
             + f'<text class="sans" x="90" y="48" font-size="19" font-weight="700" fill="{TEXT}"><tspan fill="{MUTED}" font-weight="500">{u["org"]}/</tspan>{u["repo"]}</text>'
             f'<text class="sans" x="90" y="69" font-size="13" fill="{MUTED}">{escape(u["desc"])}</text>'
-            f'<text class="sans" x="452" y="60" font-size="36" font-weight="700" fill="{TEXT}" text-anchor="end">{u["merged"]}</text>'
-            f'<text class="sans" x="452" y="80" font-size="10.5" letter-spacing="1.5" fill="{MUTED}" text-anchor="end">{u.get("unit", "MERGED")}</text>'
             f'<path d="M26 100h428" stroke="{LINE}"/>{rows}'
             f'<text class="sans" x="452" y="230" font-size="12" fill="{MUTED}" text-anchor="end">see all ↗</text>')
     return svg(W, H, body, CARD_CSS)
 
 
 def also_card():
-    W, H = 980, 200
-    rows = ""
-    for i, (org, repo, n) in enumerate(ALSO):
-        col, row = i // 4, i % 4
-        x, y = 26 + col * 476, 100 + row * 26
-        rows += (f'<g class="in" style="animation-delay:{.2+i*.08:.2f}s">{merge_icon(x, y-12, PURPLE)}'
-                 f'<text class="sans" x="{x+26}" y="{y}" font-size="14" fill="{TEXT}" opacity=".85"><tspan fill="{MUTED}">{org}/</tspan>{repo}</text>'
-                 f'<text class="sans" x="{x+440}" y="{y}" font-size="14" font-weight="600" fill="{TEXT}" text-anchor="end">{n}</text></g>')
+    W, H = 980, 92
+    items = ""
+    for i, (org, repo, av) in enumerate(ALSO):
+        x = 210 + i * 255
+        items += (f'<g class="in" style="animation-delay:{.2+i*.12:.2f}s">' + avatar(av, x, 32, 28, f"a{i}")
+                  + f'<text class="sans" x="{x+38}" y="51" font-size="14" fill="{TEXT}" opacity=".9">'
+                  f'<tspan fill="{MUTED}">{org}/</tspan>{repo}</text></g>')
     body = (card_frame(W, H)
-            + f'<text class="sans" x="26" y="44" font-size="18" font-weight="700" fill="{TEXT}">…and also merged into</text>'
-            f'<text class="sans" x="26" y="65" font-size="13" fill="{MUTED}">where the first PRs happened</text>'
-            f'<text class="sans" x="954" y="58" font-size="36" font-weight="700" fill="{TEXT}" text-anchor="end">{sum(n for *_, n in ALSO)}</text>'
-            f'<path d="M26 78h928" stroke="{LINE}"/>' + rows)
+            + f'<text class="sans" x="26" y="51" font-size="15" font-weight="600" fill="{MUTED}">also contributed to</text>'
+            + items)
     return svg(W, H, body, CARD_CSS)
 
 

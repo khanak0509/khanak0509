@@ -11,14 +11,14 @@
 <br/>
 
 <h2 align="center">⇡ upstream</h2>
-<p align="center"><sub>76 merged across 12 projects, into tools other developers use every day</sub></p>
+<p align="center"><sub>projects I keep coming back to</sub></p>
 
 <p align="center">
-  <a href="https://github.com/flutter/devtools/pulls?q=is%3Apr+author%3Akhanak0509+is%3Amerged"><img src="assets/oss-devtools.svg" width="49%" alt="flutter/devtools: 11 merged PRs" /></a>
-  <a href="https://github.com/NeuroML/klea/pulls?q=is%3Apr+author%3Akhanak0509+is%3Amerged"><img src="assets/oss-klea.svg" width="49%" alt="NeuroML/klea: 21 merged PRs" /></a>
-  <a href="https://github.com/dart-lang/sdk/commits?author=khanak0509"><img src="assets/oss-sdk.svg" width="49%" alt="dart-lang/sdk: 4 commits merged via Gerrit" /></a>
-  <a href="https://github.com/dart-lang/site-www/pulls?q=is%3Apr+author%3Akhanak0509+is%3Amerged"><img src="assets/oss-site-www.svg" width="49%" alt="dart-lang/site-www: 4 merged PRs" /></a>
-  <a href="https://github.com/search?q=author%3Akhanak0509+is%3Apr+is%3Amerged&type=pullrequests"><img src="assets/oss-also.svg" width="98.5%" alt="Also merged into Security-Screening-System, VisionMate, DSA_Project, WisdomWeaver, zulip-flutter, Hyperledger Cello, CodeBoarding and streamlit_application" /></a>
+  <a href="https://github.com/flutter/devtools/pulls?q=is%3Apr+author%3Akhanak0509+is%3Amerged"><img src="assets/oss-devtools.svg" width="49%" alt="flutter/devtools: Inspector, Performance and Logging panels" /></a>
+  <a href="https://github.com/NeuroML/klea/pulls?q=is%3Apr+author%3Akhanak0509+is%3Amerged"><img src="assets/oss-klea.svg" width="49%" alt="NeuroML/klea: RAG retrieval, MCP tooling, releases" /></a>
+  <a href="https://github.com/dart-lang/sdk/commits?author=khanak0509"><img src="assets/oss-sdk.svg" width="49%" alt="dart-lang/sdk: core library and tooling docs, via Gerrit" /></a>
+  <a href="https://github.com/dart-lang/site-www/pulls?q=is%3Apr+author%3Akhanak0509+is%3Amerged"><img src="assets/oss-site-www.svg" width="49%" alt="dart-lang/site-www: language docs and examples" /></a>
+  <a href="https://github.com/search?q=author%3Akhanak0509+is%3Apr+is%3Amerged&type=pullrequests"><img src="assets/oss-also.svg" width="98.5%" alt="Also contributed to zulip-flutter, Hyperledger Cello and CodeBoarding" /></a>
 </p>
 
 <br/>
