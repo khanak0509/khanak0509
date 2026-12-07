@@ -127,6 +127,6 @@
 
 <p align="center">
   <a href="https://khanak-khandelwal-portfolio.vercel.app">portfolio</a> ·
-  <a href="https://linkedin.com/in/khanak0509">linkedin</a> ·
+  <a href="https://www.linkedin.com/in/khanak-khandelwal-2a3bb5318/">linkedin</a> ·
   <a href="mailto:kkhanak512@gmail.com">email</a>
 </p>
