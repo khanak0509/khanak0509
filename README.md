@@ -18,7 +18,7 @@
   <a href="https://github.com/NeuroML/klea/pulls?q=is%3Apr+author%3Akhanak0509+is%3Amerged"><img src="assets/oss-klea.svg" width="49%" alt="NeuroML/klea: RAG retrieval, MCP tooling, releases" /></a>
   <a href="https://github.com/dart-lang/sdk/commits?author=khanak0509"><img src="assets/oss-sdk.svg" width="49%" alt="dart-lang/sdk: core library and tooling docs, via Gerrit" /></a>
   <a href="https://github.com/darnitdevorg/darnit/pulls?q=is%3Apr+author%3Akhanak0509+is%3Amerged"><img src="assets/oss-darnit.svg" width="49%" alt="darnitdevorg/darnit: threat modeling and security auditing" /></a>
-  <a href="https://github.com/search?q=author%3Akhanak0509+is%3Apr+is%3Amerged&type=pullrequests"><img src="assets/oss-also.svg" width="98.5%" alt="Also contributed to zulip-flutter, Hyperledger Cello and CodeBoarding" /></a>
+  <a href="https://github.com/search?q=author%3Akhanak0509+is%3Apr+is%3Amerged&type=pullrequests"><img src="assets/oss-also.svg" width="98.5%" alt="Also contributed to dart-lang/site-www, zulip-flutter and Hyperledger Cello" /></a>
 </p>
 
 <br/>

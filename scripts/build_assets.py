@@ -73,9 +73,9 @@ UPSTREAM = [
     },
 ]
 ALSO = [  # (org, repo, avatar)
+    ("dart-lang", "site-www", "dart-lang.png"),
     ("zulip", "zulip-flutter", "zulip.png"),
     ("hyperledger-cello", "cello", "hyperledger-cello.png"),
-    ("CodeBoarding", "CodeBoarding", "CodeBoarding.png"),
 ]
 
 # the stack, as a sentence: (verb, [(icon file in assets/src/icons, label), ...])
