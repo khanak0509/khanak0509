@@ -83,7 +83,7 @@ TOOLBOX = [
     ("I think in", [("py", "Python"), ("cpp", "C++")]),
     ("build with", [("flutter", "Flutter"), ("dart", "Dart"), ("fastapi", "FastAPI")]),
     ("train with", [("pytorch", "PyTorch"), ("huggingface", "Hugging Face")]),
-    ("wire agents with", [("langchain", "LangChain"), ("mcp", "MCP")]),
+    ("wire agents with", [("langgraph", "LangGraph"), ("langchain", "LangChain"), ("mcp", "MCP")]),
     ("and ship on", [("docker", "Docker"), ("kubernetes", "Kubernetes"), ("linux", "Linux")]),
 ]
 

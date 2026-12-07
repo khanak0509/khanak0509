@@ -24,7 +24,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/toolbox.svg" width="100%" alt="How I work: I think in Python and C++, build with Flutter, Dart and FastAPI, train with PyTorch and Hugging Face, wire agents with LangChain and MCP, and ship on Docker, Kubernetes and Linux." />
+  <img src="assets/toolbox.svg" width="100%" alt="How I work: I think in Python and C++, build with Flutter, Dart and FastAPI, train with PyTorch and Hugging Face, wire agents with LangGraph, LangChain and MCP, and ship on Docker, Kubernetes and Linux." />
 </div>
 
 <br/>
