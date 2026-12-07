@@ -24,7 +24,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/periodic.svg" width="100%" alt="Tech stack as a periodic table: Python, C++, Dart, TypeScript, SQL, PyTorch, LangGraph, LangChain, Hugging Face, OpenCV, scikit-learn, MCP, Flutter, FastAPI, Docker, Kubernetes, gRPC, Postgres, RabbitMQ, Linux" />
+  <img src="assets/toolbox.svg" width="100%" alt="How I work: I think in Python and C++, build with Flutter, Dart and FastAPI, train with PyTorch and Hugging Face, wire agents with LangChain and MCP, and ship on Docker, Kubernetes and Linux." />
 </div>
 
 <br/>

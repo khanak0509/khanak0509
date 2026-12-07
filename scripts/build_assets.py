@@ -78,20 +78,14 @@ ALSO = [  # (org, repo, avatar)
     ("CodeBoarding", "CodeBoarding", "CodeBoarding.png"),
 ]
 
-# (symbol, name, group) laid out in the real periodic-table silhouette
-GROUPS = {"lang": (BLUE, "languages"), "ai": (RED, "AI / ML"), "app": (GREEN, "apps"), "infra": (YELLOW, "infra")}
-ELEMENTS = {
-    (0, 0): ("Py", "Python", "lang"),       (0, 9): ("Pt", "PyTorch", "ai"),
-    (1, 0): ("C++", "C++", "lang"),         (1, 1): ("Dt", "Dart", "lang"),
-    (1, 4): ("Lg", "LangGraph", "ai"),      (1, 5): ("Lc", "LangChain", "ai"),
-    (1, 6): ("Hf", "Hugging Face", "ai"),   (1, 7): ("Cv", "OpenCV", "ai"),
-    (1, 8): ("Sk", "scikit-learn", "ai"),   (1, 9): ("Mcp", "MCP", "ai"),
-    (2, 0): ("Ts", "TypeScript", "lang"),   (2, 1): ("Sq", "SQL", "lang"),
-    (2, 2): ("Fl", "Flutter", "app"),       (2, 3): ("Fa", "FastAPI", "app"),
-    (2, 4): ("Dk", "Docker", "infra"),      (2, 5): ("K8s", "Kubernetes", "infra"),
-    (2, 6): ("Gr", "gRPC", "infra"),        (2, 7): ("Pg", "Postgres", "infra"),
-    (2, 8): ("Mq", "RabbitMQ", "infra"),    (2, 9): ("Lx", "Linux", "infra"),
-}
+# the stack, as a sentence: (verb, [(icon file in assets/src/icons, label), ...])
+TOOLBOX = [
+    ("I think in", [("py", "Python"), ("cpp", "C++")]),
+    ("build with", [("flutter", "Flutter"), ("dart", "Dart"), ("fastapi", "FastAPI")]),
+    ("train with", [("pytorch", "PyTorch"), ("huggingface", "Hugging Face")]),
+    ("wire agents with", [("langchain", "LangChain"), ("mcp", "MCP")]),
+    ("and ship on", [("docker", "Docker"), ("kubernetes", "Kubernetes"), ("linux", "Linux")]),
+]
 
 
 # ---------------------------------------------------------------- helpers
@@ -232,47 +226,62 @@ def also_card():
     return svg(W, H, body, CARD_CSS)
 
 
-# ---------------------------------------------------------------- periodic table
-def periodic():
-    T, G, PAD = 86, 8, 22
-    W = PAD * 2 + 10 * T + 9 * G
-    H = PAD * 2 + 3 * (T + 8) + 2 * G
-    TH = T + 8
+# ---------------------------------------------------------------- toolbox
+def text_width(text, size):
+    """Exact advance width of `text` in Patrick Hand, so icons sit right after words."""
+    from fontTools.ttLib import TTFont
+    font = TTFont(SRC / "patrick.woff2")
+    cmap, hmtx, upm = font.getBestCmap(), font["hmtx"], font["head"].unitsPerEm
+    return sum(hmtx[cmap[ord(c)]][0] for c in text) * size / upm
+
+
+def toolbox():
+    W, FS, ICON, LH = 1000, 32, 36, 62
+    top = 104
+    H = top + LH * len(TOOLBOX) + 8
     style = font_face() + f"""
-    .hand{{font-family:{HAND}}} .sans{{font-family:{SANS}}}
-    .el{{animation:pop .5s cubic-bezier(.2,1.4,.4,1) both}}
-    @keyframes pop{{from{{opacity:0;transform:translateY(10px) scale(.92)}}to{{opacity:1;transform:none}}}}
-    .el{{transform-box:fill-box;transform-origin:center}}
+    .hand{{font-family:{HAND}}}
+    .line{{animation:rise .7s ease-out both}}
+    @keyframes rise{{from{{opacity:0;transform:translateY(8px)}}to{{opacity:1;transform:none}}}}
     """
-    tiles, num = "", 0
-    for (r, c) in sorted(ELEMENTS):
-        sym, name, grp = ELEMENTS[(r, c)]
-        num += 1
-        color = GROUPS[grp][0]
-        x, y = PAD + c * (T + G), PAD + r * (TH + G)
-        fs = 34 if len(sym) <= 2 else 27
-        tiles += (f'<g class="el" style="animation-delay:{num*0.05:.2f}s">'
-                  f'<rect x="{x}" y="{y}" width="{T}" height="{TH}" rx="10" fill="{CARD}" stroke="{LINE}"/>'
-                  f'<rect x="{x+10}" y="{y+TH-4}" width="{T-20}" height="2" rx="1" fill="{color}" opacity=".7"/>'
-                  f'<text class="sans" x="{x+9}" y="{y+18}" font-size="11" fill="{MUTED}">{num}</text>'
-                  f'<text class="sans" x="{x+T/2}" y="{y+60}" font-size="{fs}" font-weight="700" fill="{color}" text-anchor="middle">{escape(sym)}</text>'
-                  f'<text class="sans" x="{x+T/2}" y="{y+TH-12}" font-size="10.5" fill="{TEXT}" opacity=".8" text-anchor="middle">{escape(name)}</text></g>')
-    # title sits in the empty notch, like the real table
-    tx = PAD + 2 * (T + G)
-    legend = ""
-    for i, (color, label) in enumerate(GROUPS.values()):
-        lx, ly = tx + 4 + (i % 2) * 92, PAD + TH + G + 44 + (i // 2) * 24
-        legend += (f'<rect x="{lx}" y="{ly}" width="12" height="12" rx="3" fill="{color}"/>'
-                   f'<text class="sans" x="{lx+18}" y="{ly+10.5}" font-size="12.5" fill="{MUTED}">{label}</text>')
-    title = (f'<text class="hand" x="{PAD + 5*(T+G) - G/2}" y="{PAD+62}" font-size="38" fill="{TEXT}" text-anchor="middle">elements I keep reacting with</text>'
-             f'<text class="hand" x="{tx+4}" y="{PAD+TH+G+28}" font-size="20" fill="{MUTED}">legend</text>{legend}')
-    body = f'<rect width="{W}" height="{H}" rx="20" fill="{BG}"/>{title}{tiles}'
+    verb_w = max(text_width(v, FS) for v, _ in TOOLBOX)
+
+    def layout(tools, x):
+        parts = []
+        for k, (icon, label) in enumerate(tools):
+            if k:
+                sep = "&" if k == len(tools) - 1 else ","
+                if sep == "&":
+                    x += 10
+                parts.append(("text", sep, x, MUTED))
+                x += text_width(sep, FS) + 12
+            parts.append(("icon", icon, x, None))
+            x += ICON + 10
+            parts.append(("text", label, x, TEXT))
+            x += text_width(label, FS)
+        return parts, x
+
+    widest = max(layout(t, 0)[1] for _, t in TOOLBOX)
+    left = (W - (verb_w + 24 + widest)) / 2          # center the whole block
+    verb_col = left + verb_w
+    lines = ""
+    for n, (verb, tools) in enumerate(TOOLBOX):
+        y = top + n * LH
+        g = f'<text class="hand" x="{verb_col:.0f}" y="{y}" font-size="{FS}" fill="{MUTED}" text-anchor="end">{escape(verb)}</text>'
+        for kind, val, x, color in layout(tools, verb_col + 24)[0]:
+            if kind == "icon":
+                g += img(f"icons/{val}.svg", round(x), y - ICON + 8, ICON, ICON, mime="image/svg+xml")
+            else:
+                g += f'<text class="hand" x="{x:.0f}" y="{y}" font-size="{FS}" fill="{color}">{escape(val)}</text>'
+        lines += f'<g class="line" style="animation-delay:{.15 + n*.18:.2f}s">{g}</g>'
+    head = f'<text class="hand" x="{left:.0f}" y="52" font-size="22" fill="{MUTED}" opacity=".8">how I work, roughly:</text>'
+    body = f'<rect width="{W}" height="{H}" rx="20" fill="{BG}"/>{head}{lines}'
     return svg(W, H, body, style)
 
 
 # ---------------------------------------------------------------- main
 def main():
-    out = {"hero.svg": hero(), "periodic.svg": periodic(), "oss-also.svg": also_card()}
+    out = {"hero.svg": hero(), "toolbox.svg": toolbox(), "oss-also.svg": also_card()}
     for u in UPSTREAM:
         out[f"oss-{u['slug']}.svg"] = upstream_card(u)
     for name, data in out.items():
