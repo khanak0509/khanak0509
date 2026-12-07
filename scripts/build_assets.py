@@ -63,12 +63,12 @@ UPSTREAM = [
         ],
     },
     {
-        "slug": "site-www", "org": "dart-lang", "repo": "site-www", "avatar": "dart-lang.png",
-        "desc": "Language docs & runnable examples",
+        "slug": "darnit", "org": "darnitdevorg", "repo": "darnit", "avatar": "darnit.png",
+        "desc": "Threat modeling · security auditing",
         "prs": [
-            "Make linter rule search smarter",
-            "Add abstract interface class examples",
-            "Clarify why Future.delayed prints later",
+            "Batch threat-model review findings by query & file",
+            "Stop diversity rebalance from looping forever",
+            "Skip low-scoring findings in model consultation",
         ],
     },
 ]
