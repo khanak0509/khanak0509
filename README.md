@@ -24,7 +24,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/toolbox.svg" width="100%" alt="How I work: I think in Python and C++, build with Flutter, Dart and FastAPI, train with PyTorch and Hugging Face, wire agents with LangGraph, LangChain and MCP, and ship on Docker, Kubernetes and Linux." />
+  <img src="assets/toolbox.svg" width="100%" alt="How I work: I think in Python, Dart, C++ and SQL; build with Flutter, FastAPI, React and WebSockets; train with PyTorch, TensorFlow and Transformers; wire agents with LangGraph, LangChain and MCP; store in Postgres, MySQL, Redis and Firebase; queue and watch with RabbitMQ and Prometheus; and ship on Docker, Kubernetes and GitHub." />
 </div>
 
 <br/>

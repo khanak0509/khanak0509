@@ -80,13 +80,14 @@ ALSO = [  # (org, repo, avatar)
 
 # the stack, as a sentence: (verb, [(icon file in assets/src/icons, label), ...])
 TOOLBOX = [
-    ("I think in", [("py", "Python"), ("cpp", "C++")]),
-    ("build with", [("flutter", "Flutter"), ("dart", "Dart"), ("fastapi", "FastAPI")]),
-    ("train with", [("pytorch", "PyTorch"), ("huggingface", "Hugging Face")]),
+    ("I think in", [("py", "Python"), ("dart", "Dart"), ("cpp", "C++"), ("sql", "SQL")]),
+    ("build with", [("flutter", "Flutter"), ("fastapi", "FastAPI"), ("react", "React"), ("websocket", "WebSockets")]),
+    ("train with", [("pytorch", "PyTorch"), ("tensorflow", "TensorFlow"), ("huggingface", "Transformers")]),
     ("wire agents with", [("langgraph", "LangGraph"), ("langchain", "LangChain"), ("mcp", "MCP")]),
-    ("and ship on", [("docker", "Docker"), ("kubernetes", "Kubernetes"), ("linux", "Linux")]),
+    ("store in", [("postgres", "Postgres"), ("mysql", "MySQL"), ("redis", "Redis"), ("firebase", "Firebase")]),
+    ("queue & watch with", [("rabbitmq", "RabbitMQ"), ("prometheus", "Prometheus")]),
+    ("and ship on", [("docker", "Docker"), ("kubernetes", "Kubernetes"), ("github", "GitHub")]),
 ]
-
 
 # ---------------------------------------------------------------- helpers
 def b64(name):
